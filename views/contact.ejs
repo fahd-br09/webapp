@@ -1,0 +1,84 @@
+<%- include('partials/header', { title, currentPage }) %>
+
+<div class="page-header">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get in touch with our team during business hours</p>
+    </div>
+</div>
+
+<section class="contact-section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>We're here to help you succeed. Reach out to us during our business hours for immediate assistance.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <strong>📍 Address:</strong>
+                        <p>123 Business Street<br>
+                        Professional District<br>
+                        City, State 12345</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>📞 Phone:</strong>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>✉️ Email:</strong>
+                        <p>info@businesssolutions.com</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>🕒 Business Hours:</strong>
+                        <p>Monday - Friday<br>
+                        9:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Service Interest</label>
+                        <select id="service" name="service">
+                            <option value="">Select a service</option>
+                            <option value="consulting">Business Consulting</option>
+                            <option value="technology">Technology Solutions</option>
+                            <option value="analytics">Data Analytics</option>
+                            <option value="marketing">Marketing Strategy</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<%- include('partials/footer') %>
